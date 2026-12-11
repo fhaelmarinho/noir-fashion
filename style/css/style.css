@@ -1,0 +1,30 @@
+@import url("/style/css/header.css");
+@import url("/style/css/hero.css");
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans+Flex&family=Inder&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+:root{
+    --cor-branca: #ebecee;
+    --cor-preta: #111111;
+    --fonte-inter: "Inter", sans-serif;
+}
+
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    color: var(--cor-preta);
+    background-color: var(var(--cor-branca));
+    font-family: Arial, var(--fonte-inter), Helvetica, sans-serif;
+}
+
+a{
+    color: inherit; /* A cor do texto, seja forçadamente a cor do pai- */
+    text-decoration: none;
+}
